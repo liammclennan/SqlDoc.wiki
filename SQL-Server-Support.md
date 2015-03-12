@@ -38,6 +38,10 @@ There are [many more options available for querying sql server xml](http://www.b
 Indexing
 ------
 
+Firstly, enable XML indexing:
+
+    EXECUTE AdventureWorks.sys.sp_db_selective_xml_index AdventureWorks, TRUE
+
 ### Primary XML Indexing
 
 [Sql server xml indexes traditionally index everything](https://www.simple-talk.com/sql/database-administration/getting-started-with-xml-indexes/), which is convenient, bulky and slow. 
